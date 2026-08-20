@@ -72,9 +72,9 @@ if %errorlevel%==0 (
 echo  Текущий цвет значков: %CURRENT%
 echo.
 echo   1 - Изменить цвет значков на %ALT%
-echo   2 - Проверить обновления yt-dlp
+echo   2 - 🔄 Проверить обновления yt-dlp
 echo.
-echo   3 - Удалить
+echo   3 - ❌ Удалить
 echo.
 echo  GitHub: https://github.com/cr1mzx/dlpx
 echo  --------------------------------------
